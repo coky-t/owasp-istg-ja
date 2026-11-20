@@ -166,7 +166,7 @@ UART インタフェースパラメータを特定すること自体は脆弱性
 - [sigrok/PulseView Logic Analyzer Software](https://sigrok.org/wiki/PulseView)
 - [HydraBus UART Mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide)
 - [Bus Pirate UART Documentation](https://buspirate.com/bus-pirate-uart/)
-- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — Related requirements: V5.1.1 (platform supports disabling or protecting access to debug interfaces such as JTAG, SWD and UART)
+- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連する要件: V5.1.1 (プラットフォームは JTAG, SWD, UART などのデバッグインタフェースへのアクセスの無効化または保護をサポートしている)
 
 ### シリアル出力での機密データの開示 (Disclosure of Sensitive Data in Serial Output) (ISTG-INT[UART]-INFO-002) <a name="disclosure-of-sensitive-data-in-serial-output-istg-intuart-info-002"></a>
 
