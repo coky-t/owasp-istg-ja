@@ -118,7 +118,7 @@ UART 通信の文脈での認可は、シリアルコンソールやブートロ
 - [CVE-2023-48426 - U-Boot Shell Accessible via UART Interrupt (CVSS 10.0)](https://www.tenable.com/cve/CVE-2023-48426)
 - [CVE-2024-22013 - U-Boot Environment Read from Unauthenticated Partition](https://github.com/advisories/GHSA-7j8v-7qw4-w29q)
 - [CVE-2023-39902 - U-Boot SPL Unauthenticated Code Execution via FIT Image](https://community.nxp.com/t5/i-MX-Security/U-Boot-Secondary-Program-Loader-Authentication-Vulnerability-CVE/ta-p/1736196)
-- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連する要件: V2.2.4 (デバッグ機能は承認されたスタッフにのみアクセス可能であり、アクセスは監視またはログ記録されている); V3.1.3 (USB や UART などの通信インタフェースはすべてのブートステージで無効化または保護されている); V5.1.1 (プラットフォームは JTAG, SQD, UART などのデバッグインタフェースへのアクセスの無効化または保護をサポートしている)
+- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連要件: V2.2.4 (デバッグ機能は承認されたスタッフにのみアクセス可能であり、アクセスは監視またはログ記録されている); V3.1.3 (USB や UART などの通信インタフェースはすべてのブートステージで無効化または保護されている); V5.1.1 (プラットフォームは JTAG, SQD, UART などのデバッグインタフェースへのアクセスの無効化または保護をサポートしている)
 
 ## 情報収集 (Information Gathering) (ISTG-INT[UART]-INFO) <a name="information-gathering-istg-intuart-info"></a>
 
@@ -166,7 +166,7 @@ UART インタフェースパラメータを特定すること自体は脆弱性
 - [sigrok/PulseView Logic Analyzer Software](https://sigrok.org/wiki/PulseView)
 - [HydraBus UART Mode](https://github.com/hydrabus/hydrafw/wiki/HydraFW-UART-guide)
 - [Bus Pirate UART Documentation](https://buspirate.com/bus-pirate-uart/)
-- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連する要件: V5.1.1 (プラットフォームは JTAG, SWD, UART などのデバッグインタフェースへのアクセスの無効化または保護をサポートしている)
+- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連要件: V5.1.1 (プラットフォームは JTAG, SWD, UART などのデバッグインタフェースへのアクセスの無効化または保護をサポートしている)
 
 ### シリアル出力での機密データの開示 (Disclosure of Sensitive Data in Serial Output) (ISTG-INT[UART]-INFO-002) <a name="disclosure-of-sensitive-data-in-serial-output-istg-intuart-info-002"></a>
 
@@ -202,7 +202,7 @@ IoT デバイスは、一般的に、ブート時や通常動作時に、UART �
 
 **対応策**
 
-Serial output in production firmware must be reduced to the minimum required for device operation. Debug and verbose logging levels must be disabled at compile time for production builds. Credentials, keys, and sensitive configuration data must never be printed to any interface including the serial console. Firmware version information, if required for diagnostics, should not be printed in a format that directly maps to known vulnerability databases.
+製品ファームウェアでのシリアル出力はデバイスの動作に必要最小限に限定しなければなりません。デバッグと詳細ログ記録レベルは製品ビルドのコンパイル時に無効にしなければなりません。クレデンシャル、鍵、機密性の高い設定データはシリアルコンソールを含むいずれのインタフェースにも出力してはいけません。ファームウェアバージョンは、診断に必要な場合でも、既知の脆弱性データベースと直接マップする形式で出力すべきではありません。
 
 **参考情報**
 
