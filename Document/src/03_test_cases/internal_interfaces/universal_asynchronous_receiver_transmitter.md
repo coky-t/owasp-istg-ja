@@ -208,7 +208,7 @@ IoT デバイスは、一般的に、ブート時や通常動作時に、UART �
 
 - [minicom Serial Terminal](https://salsa.debian.org/minicom-team/minicom)
 - [picocom Minimal Serial Terminal](https://github.com/npat-efault/picocom)
-- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — Related requirements: V2.1.9 (authentication credentials not hardcoded in firmware or ecosystem applications); V3.1.6 (bootloader stages do not expose sensitive information during start-up)
+- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連要件: V2.1.9 (認証クレデンシャルはファームウェアやエコシステムアプリケーションにハードコードされていない); V3.1.6 (ブートローダーステージは起動時に機密データを露出していない)
 
 ## 入力バリデーション (Input Validation) (ISTG-INT[UART]-INPV) <a name="input-validation-istg-intuart-inpv"></a>
 
