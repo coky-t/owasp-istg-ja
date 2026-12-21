@@ -212,7 +212,7 @@ IoT デバイスは、一般的に、ブート時や通常動作時に、UART �
 
 ## 入力バリデーション (Input Validation) (ISTG-INT[UART]-INPV) <a name="input-validation-istg-intuart-inpv"></a>
 
-Input validation testing via the UART interface focuses on whether commands or data submitted through the serial console are properly validated and handled. A serial console that accepts commands without sufficient validation may allow an attacker to execute unintended operations, escalate privileges, or destabilize the device.
+UART インタフェースを介した入力バリデーションテストは、シリアルコンソールを通じて送信されたコマンドやデータが適切に検証および処理されているかどうかに焦点を当てています。十分なバリデーションなしでコマンドを受け入れるシリアルコンソールは、攻撃者によって意図しない操作を実行したり、権限を昇格したり、またはデバイスを不安定にする恐れがあります。
 
 ### シリアルインタフェースを介したコマンドインジェクション (Command Injection via Serial Interface) (ISTG-INT[UART]-INPV-001) <a name="command-injection-via-serial-interface-istg-intuart-inpv-001"></a>
 
