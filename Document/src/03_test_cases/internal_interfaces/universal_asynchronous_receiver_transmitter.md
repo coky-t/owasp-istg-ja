@@ -231,7 +231,7 @@ UART インタフェースを介した入力バリデーションテストは、
 
 **要旨**
 
-If a UART serial console accepts commands without proper input validation, an attacker may be able to inject operating system commands, manipulate bootloader environment variables, or trigger unintended device behavior. This is particularly relevant in restricted shell environments or custom command interfaces where filtering is implemented but may be bypassable, as well as in bootloader environments where environment variable expansion may lead to unintended command execution.
+UART シリアルコンソールが適切な入力バリデーションなしでコマンドを受け入れると、攻撃者はオペレーティングシステムのコマンドを注入したり、ブートローダー環境変数を操作したり、意図しないデバイス動作をトリガーできる可能性があります。これは、フィルタリングが実装されていてもバイパスできる恐れがある、制限のあるシェル環境やカスタムコマンドインタフェースで特に関連します。また、環境変数の展開で意図しないコマンド実行につながる可能性のあるブートローダー環境でも同様です。
 
 **テスト目的**
 
