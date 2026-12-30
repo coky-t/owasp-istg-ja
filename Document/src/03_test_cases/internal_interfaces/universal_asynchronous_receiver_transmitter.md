@@ -244,7 +244,7 @@ UART シリアルコンソールが適切な入力バリデーションなしで
 
 **対応策**
 
-Serial console command interfaces must validate and sanitize all input before processing. Restricted shell environments must be hardened against escape techniques. Bootloader environment variables that influence the boot process must be set as read-only in production builds. Where a serial console is not required in production, it must be disabled entirely in firmware rather than relying on input filtering as the sole protection.
+シリアルコンソールインタフェースはすべての入力を処理前に検証およびサニタイズしなければなりません。制限のあるシェル環境はエスケープ技法に対して堅牢化されなければなりません。ブートプロセスに影響するブートローダー環境変数は製品版ビルドでは読み取り専用に設定されなければなりません。シリアルコンソールが製品では必要ない場合、入力フィルタリングのみで保護するのではなく、ファームウェアで完全に無効化されなければなりません。
 
 **参考情報**
 
