@@ -250,4 +250,4 @@ UART シリアルコンソールが適切な入力バリデーションなしで
 
 - [U-Boot Environment Variable Security](https://docs.u-boot.org/en/latest/usage/environment.html)
 - [GNU Screen Terminal Multiplexer](https://www.gnu.org/software/screen/)
-- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — Related requirements: V3.1.3 (communication interfaces such as USB and UART disabled or protected at every boot stage)
+- OWASP [IoT Security Verification Standard (ISVS)](https://owasp.org/IoT-Security-Verification-Standard-ISVS/) — 関連要件: V3.1.3 (USB や UART といった通信インタフェースがブートプロセスのすべてのステージで無効化または保護されている)
