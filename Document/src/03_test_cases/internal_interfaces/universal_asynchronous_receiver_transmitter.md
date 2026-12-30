@@ -235,12 +235,12 @@ UART シリアルコンソールが適切な入力バリデーションなしで
 
 **テスト目的**
 
-- Based on [ISTG-INT\[UART\]-AUTHZ-001](#unauthenticated-access-to-serial-console-istg-intuart-authz-001), access to the serial console must be established.
-- If a full shell is accessible, standard OS command injection techniques must be tested including shell metacharacters (`;`, `|`, `&&`, `` ` ``, `$()`), path traversal, and environment variable manipulation.
-- If a restricted shell or custom command interface is accessible, alternate line-termination and delimiter handling must be assessed, including CR/LF variants (`\r`, `\n`) and raw byte values (`0x0D`, `0x0A`) where the serial parser handles raw input.
-- If a restricted shell or custom command interface is accessible, it must be assessed whether the command set can be escaped or bypassed to execute arbitrary commands.
-- In bootloader environments (see [ISTG-INT\[UART\]-AUTHZ-002](#bootloader-interrupt-via-serial-console-istg-intuart-authz-002)), environment variable injection must be tested by setting variables such as `bootcmd` or `bootargs` to include malicious commands that execute during the boot process.
-- The stability and recovery behavior of the device following malformed or unexpected input must be documented.
+- [ISTG-INT\[UART\]-AUTHZ-001](#unauthenticated-access-to-serial-console-istg-intuart-authz-001) に基づき、シリアルコンソールへのアクセスを確立しなければなりません。
+- 完全なシェルにアクセス可能な場合、シェルのメタ文字 (`;`, `|`, `&&`, `` ` ``, `$()`)、パストラバーサル、環境変数の操作など、標準的な OS コマンドインジェクション技法をテストしなければなりません。
+- 制限のあるシェルやカスタムコマンドインタフェースにアクセス可能な場合、CR/LF のバリエーション (`\r`, `\n`) や、シリアルパーサーが生の入力を処理する際の生のバイト値 (`0x0D`, `0x0A`) など、代替の行終端や区切り文字の処理を評価しなければなりません。
+- 制限のあるシェルやカスタムコマンドインタフェースにアクセス可能な場合、コマンドセットがエスケープまたはバイパスされて、任意のコマンドを実行できるかどうかを評価しなければなりません。
+- ブートローダー環境 ([ISTG-INT\[UART\]-AUTHZ-002](#bootloader-interrupt-via-serial-console-istg-intuart-authz-002) 参照) では、`bootcmd` や `bootargs` といった変数に、ブートプロセス時に実行する悪意のあるコマンドを含むように設定して、環境変数インジェクションをテストしなければなりません。
+- 不正な入力や予期せぬ入力に対する、デバイスのスタビリティおよびリカバリの挙動を文書化しなければなりません。
 
 **対応策**
 
